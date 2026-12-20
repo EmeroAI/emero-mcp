@@ -1,5 +1,7 @@
 # Emero MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-emeroai-emero-mcp-a9f627c4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-emeroai-emero-mcp-a9f627c4)
+
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/emeroai/emero-mcp)
 
 **Teach your AI assistant to make pro images and video.**
